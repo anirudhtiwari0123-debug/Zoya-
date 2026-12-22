@@ -1,0 +1,6 @@
+{
+  "name": "ZOYA AI",
+  "description": "Your Personal AI Companion ❤️ — Real-time Gemini Live voice-to-voice personal AI assistant created by Chhotu Tiwari.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
